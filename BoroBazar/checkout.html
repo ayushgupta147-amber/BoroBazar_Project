@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Checkout | BoroBazar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body data-page="checkout">
+    <div class="announcement">
+        <div class="container d-flex justify-content-between flex-wrap gap-2"><span><i class="bi bi-truck"></i> Free
+                delivery on orders over ₹999 | Freshness at your doorstep</span><span>Need help? <a
+                    href="contact.html">Talk to our team</a></span></div>
+    </div>
+    <header class="site-header">
+        <div class="container header-main"><button class="icon-btn d-lg-none" data-bs-toggle="offcanvas"
+                data-bs-target="#mobileNav"><i class="bi bi-list"></i></button><a class="brand" href="index.html"><span
+                    class="brand-mark"><i class="bi bi-basket2-fill"></i></span><span>Boro<span>Bazar</span><small>FRESH
+                        MARKETPLACE</small></span></a>
+            <form class="search-box" id="searchForm"><select>
+                    <option>All categories</option>
+                </select><input id="searchInput" placeholder="Search for products..."><button><i
+                        class="bi bi-search"></i></button></form>
+            <div class="header-actions"><a href="wishlist.html" class="head-action"><i
+                        class="bi bi-heart"></i><span>Wishlist</span><b class="count" id="wishCount">0</b></a><a
+                    href="account.html" class="head-action"><i class="bi bi-person"></i><span>Account</span></a><a
+                    href="cart.html" class="head-action"><i class="bi bi-bag"></i><span>Cart</span><b class="count"
+                        id="cartCount">0</b></a></div>
+        </div>
+        <nav class="main-nav">
+            <div class="container d-flex align-items-center"><a class="departments" href="categories.html"><i
+                        class="bi bi-grid"></i> Browse departments <i class="bi bi-chevron-down ms-auto"></i></a>
+                <div class="nav-links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a
+                        href="categories.html">Categories</a><a href="shop.html?sale=1">Special offers</a><a
+                        href="about.html">About</a><a href="contact.html">Contact</a></div><a class="track-link ms-auto"
+                    href="account.html"><i class="bi bi-box-seam"></i> Track order</a>
+            </div>
+        </nav>
+    </header>
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileNav">
+        <div class="offcanvas-header"><a class="brand" href="index.html">BoroBazar</a><button class="btn-close"
+                data-bs-dismiss="offcanvas"></button></div>
+        <div class="offcanvas-body d-grid gap-3"><a href="index.html">Home</a><a href="shop.html">Shop</a><a
+                href="categories.html">Categories</a><a href="wishlist.html">Wishlist</a><a href="about.html">About
+                us</a><a href="contact.html">Contact</a></div>
+    </div>
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumbs"><a href="index.html">Home</a> / Checkout</div>
+                <h1>Checkout</h1>
+                <p>A few details and your market order is on its way.</p>
+            </div>
+        </section>
+        <div class="container content-section">
+            <div id="checkoutContent">
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <form id="checkoutForm" class="info-card">
+                            <h3 class="mb-4">Delivery details</h3>
+                            <div class="row g-3">
+                                <div class="col-md-6"><label class="form-label">First name</label><input
+                                        class="form-control" required></div>
+                                <div class="col-md-6"><label class="form-label">Last name</label><input
+                                        class="form-control" required></div>
+                                <div class="col-12"><label class="form-label">Email address</label><input type="email"
+                                        class="form-control" required></div>
+                                <div class="col-12"><label class="form-label">Phone number</label><input type="tel"
+                                        class="form-control" required></div>
+                                <div class="col-12"><label class="form-label">Street address</label><input
+                                        class="form-control" required></div>
+                                <div class="col-md-6"><label class="form-label">City</label><input class="form-control"
+                                        required></div>
+                                <div class="col-md-6"><label class="form-label">PIN code</label><input
+                                        class="form-control" required></div>
+                                <div class="col-12"><label class="form-label">Payment method</label><select
+                                        class="form-select">
+                                        <option>Cash on delivery (demo)</option>
+                                        <option>UPI (demo only)</option>
+                                    </select></div>
+                                <div class="col-12"><button class="primary-btn w-100">PLACE DEMO ORDER</button><small
+                                        class="text-secondary d-block mt-2">No real payment will be collected.</small>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="summary-card">
+                            <h4>Order summary</h4>
+                            <div class="summary-line"><span>Items</span><span>From your basket</span></div>
+                            <div class="summary-line summary-total"><span>Estimated total</span><b
+                                    id="checkoutTotal">₹0.00</b></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4"><a class="brand footer-brand" href="index.html"><span class="brand-mark"><i
+                                class="bi bi-basket2-fill"></i></span><span>Boro<span>Bazar</span><small>FRESH
+                                MARKETPLACE</small></span></a>
+                    <p class="footer-about">A thoughtful neighbourhood market for everyday essentials, seasonal finds
+                        and all the good things in between.</p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6>Explore</h6><a href="shop.html">Shop all</a><a href="categories.html">Categories</a><a
+                        href="about.html">Our story</a>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6>Customer care</h6><a href="contact.html">Contact us</a><a href="faq.html">FAQs</a><a
+                        href="account.html">My account</a>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6>Information</h6><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a><a
+                        href="shipping.html">Shipping</a>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6>Get in touch</h6>
+                    <p class="footer-contact">hello@borobazar.example<br>+91 98765 43210</p>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2026 BoroBazar. Demo storefront.</span><span>Made by <b><u>Ayush Gupta</u></b>  <i
+                        class="bi bi-heart-fill"></i></span></div>
+        </div>
+    </footer>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="siteToast" class="toast">
+            <div class="toast-body">Added.</div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

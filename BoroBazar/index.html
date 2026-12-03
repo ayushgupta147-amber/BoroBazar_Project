@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BoroBazar — Fresh groceries, delivered</title>
+  <link rel="shortcut icon" href="Screenshot (24).png" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body data-page="home">
+  <div class="announcement">
+    <div class="container d-flex justify-content-between flex-wrap gap-2"><span><i class="bi bi-truck"></i> Free
+        delivery on orders over ₹999 <span class="mx-2 opacity-50">|</span> Freshness at your doorstep</span><span>Need
+        help? <a href="contact.html">Talk to our team</a></span></div>
+  </div>
+  <header class="site-header">
+    <div class="container header-main">
+      <button class="icon-btn d-lg-none" data-bs-toggle="offcanvas" data-bs-target="#mobileNav"
+        aria-label="Open menu"><i class="bi bi-list"></i></button>
+      <a class="brand" href="index.html"><span class="brand-mark"><i
+            class="bi bi-basket2-fill"></i></span><span>Boro<span>Bazar</span><small>FRESH
+            MARKETPLACE</small></span></a>
+      <form class="search-box" id="searchForm"><select aria-label="Search category">
+          <option>All categories</option>
+          <option>Fresh vegetables</option>
+          <option>Fruits</option>
+          <option>Dairy & eggs</option>
+          <option>Bakery</option>
+        </select><input id="searchInput" type="search" placeholder="Search for products..."
+          aria-label="Search products"><button aria-label="Search"><i class="bi bi-search"></i></button></form>
+      <div class="header-actions"><a href="wishlist.html" class="head-action"><i
+            class="bi bi-heart"></i><span>Wishlist</span><b class="count" id="wishCount">0</b></a><a href="account.html"
+          class="head-action"><i class="bi bi-person"></i><span>Account</span></a><a href="cart.html"
+          class="head-action cart-head"><i class="bi bi-bag"></i><span>Cart</span><b class="count"
+            id="cartCount">0</b></a></div>
+    </div>
+    <nav class="main-nav">
+      <div class="container d-flex align-items-center"><a class="departments" href="categories.html"><i
+            class="bi bi-grid"></i> Browse departments <i class="bi bi-chevron-down ms-auto"></i></a>
+        <div class="nav-links"><a class="active" href="index.html">Home</a><a href="shop.html">Shop</a><a
+            href="categories.html">Categories</a><a href="shop.html?sale=1">Special offers <em>Hot</em></a><a
+            href="about.html">About</a><a href="contact.html">Contact</a></div><a class="track-link ms-auto"
+          href="account.html"><i class="bi bi-box-seam"></i> Track order</a>
+      </div>
+    </nav>
+  </header>
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileNav">
+    <div class="offcanvas-header"><a class="brand" href="index.html">Boro<span>Bazar</span></a><button class="btn-close"
+        data-bs-dismiss="offcanvas"></button></div>
+    <div class="offcanvas-body d-grid gap-3"><a href="index.html">Home</a><a href="shop.html">Shop</a><a
+        href="categories.html">Categories</a><a href="wishlist.html">Wishlist</a><a href="about.html">About us</a><a
+        href="contact.html">Contact</a></div>
+  </div>
+  <main>
+    <section class="container hero-wrap">
+      <aside class="category-sidebar">
+        <h6>SHOP BY CATEGORY</h6><a href="shop.html?category=vegetables"><i class="bi bi-flower1"></i> Fresh vegetables
+          <i class="bi bi-chevron-right"></i></a><a href="shop.html?category=fruits"><i class="bi bi-apple"></i> Fresh
+          fruits <i class="bi bi-chevron-right"></i></a><a href="shop.html?category=dairy"><i
+            class="bi bi-cup-straw"></i> Dairy & eggs <i class="bi bi-chevron-right"></i></a><a
+          href="shop.html?category=bakery"><i class="bi bi-basket"></i> Bakery & bread <i
+            class="bi bi-chevron-right"></i></a><a href="shop.html?category=meat"><i class="bi bi-egg-fried"></i> Meat &
+          seafood <i class="bi bi-chevron-right"></i></a><a href="shop.html?category=pantry"><i
+            class="bi bi-box-seam"></i> Pantry staples <i class="bi bi-chevron-right"></i></a><a
+          href="shop.html?category=beverages"><i class="bi bi-cup-hot"></i> Drinks & beverages <i
+            class="bi bi-chevron-right"></i></a><a href="categories.html"><i class="bi bi-three-dots"></i> More
+          categories <i class="bi bi-chevron-right"></i></a>
+        <div class="side-promo"><small>MARKET FAVOURITES</small><strong>Good food.<br>Good mood.</strong><a
+            href="shop.html">Explore now <i class="bi bi-arrow-right"></i></a></div>
+      </aside>
+      <div class="hero-slider">
+        <div class="hero-slide active"
+          style="--hero:url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1800&q=90')">
+          <div class="hero-copy"><span class="eyebrow">FRESH • LOCAL • NATURAL</span>
+            <h1>Good food<br>for <i>good living.</i></h1>
+            <p>Thoughtfully sourced everyday essentials, picked fresh and delivered with care.</p><a
+              class="btn btn-forest" href="shop.html">Shop fresh now <i class="bi bi-arrow-up-right"></i></a>
+            <div class="hero-dots"><b></b><span></span><span></span></div>
+          </div>
+        </div>
+        <button class="slider-arrow prev" aria-label="Previous slide"><i class="bi bi-arrow-left"></i></button><button
+          class="slider-arrow next" aria-label="Next slide"><i class="bi bi-arrow-right"></i></button>
+        <div class="hero-stamp"><i class="bi bi-leaf"></i><span>Picked fresh<br>every morning</span></div>
+      </div>
+    </section>
+    <section class="container category-section section-space">
+      <div class="section-heading">
+        <div><span class="eyebrow">FIND YOUR FAVOURITES</span>
+          <h2>What are you <i>craving?</i></h2>
+          <p>Explore our carefully curated market aisles</p>
+        </div><a class="text-link" href="categories.html">View all categories <i class="bi bi-arrow-up-right"></i></a>
+      </div>
+      <div class="category-grid">
+        <a class="category-tile" href="shop.html?category=vegetables"><img
+            src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=85"><b>Vegetables</b><small>Fresh
+            from the farm</small></a>
+        <a class="category-tile" href="shop.html?category=fruits"><img
+            src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=500&q=85"><b>Fresh
+            fruits</b><small>Nature's sweetest</small></a>
+        <a class="category-tile" href="shop.html?category=dairy"><img
+            src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=500&q=85"><b>Dairy
+            & eggs</b><small>Everyday goodness</small></a>
+        <a class="category-tile" href="shop.html?category=bakery"><img
+            src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=85"><b>Bakery</b><small>Freshly
+            baked daily</small></a>
+        <a class="category-tile" href="shop.html?category=pantry"><img
+            src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=500&q=85"><b>Pantry</b><small>Kitchen
+            essentials</small></a>
+        <a class="category-tile" href="shop.html?category=beverages"><img
+            src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=500&q=85"><b>Beverages</b><small>Refresh
+            & recharge</small></a>
+      </div>
+    </section>
+    <section class="deal-band">
+      <div class="container deal-inner">
+        <div><span class="eyebrow light">THE MARKET WEEKEND EDIT</span>
+          <h2>Little treats.<br><i>Lovely prices.</i></h2>
+          <p>Save on the good stuff while the offer lasts.</p><a class="btn btn-light" href="shop.html?sale=1">Explore
+            the deals <i class="bi bi-arrow-right"></i></a>
+        </div>
+        <div class="deal-clock"><small>WEEKEND DEAL ENDS IN</small>
+          <div class="countdown"><span><b id="days">02</b><small>Days</small></span><span><b
+                id="hours">12</b><small>Hours</small></span><span><b
+                id="minutes">48</b><small>Minutes</small></span><span><b
+                id="seconds">09</b><small>Seconds</small></span></div>
+          <div class="deal-image"><img
+              src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=85"
+              alt="Fresh market vegetables"></div>
+        </div>
+      </div>
+    </section>
+    <section class="container section-space">
+      <div class="section-heading">
+        <div><span class="eyebrow">HANDPICKED FOR YOU</span>
+          <h2>Best seller <i>groceries</i></h2>
+          <p>Everyday essentials our customers come back for</p>
+        </div><a class="text-link" href="shop.html">Shop all products <i class="bi bi-arrow-up-right"></i></a>
+      </div>
+      <div class="row g-3" id="featuredProducts"></div>
+    </section>
+    <section class="container collection-section section-space">
+      <div class="collection-card collection-one">
+        <div><span class="eyebrow">A LITTLE SOMETHING GREEN</span>
+          <h3>Make room<br>for <i>fresh.</i></h3>
+          <p>Brighten up your table with the season's best produce.</p><a href="shop.html?category=vegetables"
+            class="text-link">Shop vegetables <i class="bi bi-arrow-up-right"></i></a>
+        </div><img src="https://images.unsplash.com/photo-1518843875459-f738682238a6?auto=format&fit=crop&w=800&q=85">
+      </div>
+      <div class="collection-card collection-two">
+        <div><span class="eyebrow">GOOD MORNING, BAKER</span>
+          <h3>Fresh from<br>the <i>oven.</i></h3>
+          <p>Golden crusts, soft centres and the best kind of mornings.</p><a href="shop.html?category=bakery"
+            class="text-link">Explore bakery <i class="bi bi-arrow-up-right"></i></a>
+        </div><img src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=800&q=85">
+      </div>
+    </section>
+    <section class="container section-space">
+      <div class="section-heading">
+        <div><span class="eyebrow">GOOD FOOD, GOOD PEOPLE</span>
+          <h2>Popular <i>right now</i></h2>
+          <p>Discover what's fresh in the market this week</p>
+        </div><a class="text-link" href="shop.html">Discover more <i class="bi bi-arrow-up-right"></i></a>
+      </div>
+      <div class="row g-3" id="popularProducts"></div>
+    </section>
+    <section class="container app-promo section-space">
+      <div class="app-copy"><span class="eyebrow">YOUR MARKET, IN YOUR POCKET</span>
+        <h2>Good groceries.<br><i>One little tap away.</i></h2>
+        <p>Shop your favourites, track your delivery and find something delicious for every day.</p>
+        <div class="app-buttons"><a href="#"><i class="bi bi-apple"></i><span><small>Download on the</small>App
+              Store</span></a><a href="#"><i class="bi bi-google-play"></i><span><small>GET IT ON</small>Google
+              Play</span></a></div>
+      </div>
+      <div class="app-visual">
+        <div class="phone-mock">
+          <div class="phone-top"></div>
+          <div class="phone-brand">Boro<span>Bazar</span></div><img
+            src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=500&q=80">
+          <h5>Fresh picks<br>for you</h5>
+          <div class="phone-products"><span></span><span></span><span></span></div>
+        </div>
+        <div class="app-leaf"><i class="bi bi-leaf"></i></div>
+      </div>
+    </section>
+    <section class="container testimonial-section section-space">
+      <div class="section-heading">
+        <div><span class="eyebrow">KIND WORDS FROM OUR TABLE</span>
+          <h2>Love from our <i>community</i></h2>
+        </div>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <article class="quote-card">
+            <div class="stars">★★★★★</div>
+            <p>“The produce is always so fresh and the delivery is wonderfully reliable. It has made weekly shopping a
+              joy.”</p><b>Priya S.</b><small>Regular customer</small>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="quote-card">
+            <div class="stars">★★★★★</div>
+            <p>“Beautiful selection, fair prices and thoughtful packaging. The bakery section is a particular
+              favourite.”</p><b>Rohan M.</b><small>Happy home cook</small>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="quote-card">
+            <div class="stars">★★★★★</div>
+            <p>“I love being able to find seasonal ingredients in one place. Everything feels carefully chosen.”</p>
+            <b>Ananya K.</b><small>Market regular</small>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="newsletter">
+      <div class="container newsletter-inner">
+        <div><span class="eyebrow light">A NOTE FROM THE MARKET</span>
+          <h2>A little freshness<br>in your <i>inbox.</i></h2>
+          <p>Get seasonal picks, recipes and lovely offers.</p>
+        </div>
+        <form id="newsletterForm"><input type="email" required placeholder="Your email address"><button
+            class="btn btn-light">Sign me up <i class="bi bi-arrow-right"></i></button><small
+            id="newsletterMsg"></small></form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4"><a class="brand footer-brand" href="index.html"><span class="brand-mark"><i
+                class="bi bi-basket2-fill"></i></span><span>Boro<span>Bazar</span><small>FRESH
+                MARKETPLACE</small></span></a>
+          <p class="footer-about">A thoughtful neighbourhood market for everyday essentials, seasonal finds and all the
+            good things in between.</p>
+          <div class="socials"><a href="#"><i class="bi bi-instagram"></i></a><a href="#"><i
+                class="bi bi-facebook"></i></a><a href="#"><i class="bi bi-pinterest"></i></a></div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Explore</h6><a href="shop.html">Shop all</a><a href="categories.html">Categories</a><a
+            href="shop.html?sale=1">Special offers</a><a href="about.html">Our story</a>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Customer care</h6><a href="contact.html">Contact us</a><a href="faq.html">FAQs</a><a
+            href="account.html">My account</a><a href="cart.html">Shopping cart</a>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Information</h6><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms & conditions</a><a
+            href="shipping.html">Shipping & returns</a>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Get in touch</h6>
+          <p class="footer-contact">Mon–Sat, 8am–8pm<br>hello@borobazar.example<br>+91 98765 43210</p>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 BoroBazar. A demo storefront for learning.</span><span>Made by <b><u>Ayush
+              Gupta</u></b> <i class="bi bi-heart-fill"></i></span></div>
+    </div>
+  </footer>
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="siteToast" class="toast" role="status">
+      <div class="toast-body">Added to your basket.</div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
